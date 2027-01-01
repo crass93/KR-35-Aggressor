@@ -7,13 +7,13 @@ this mod was created as a PALAs counterpart to the FS-12 Revoker and FS-20 vorte
 
 REQUIRES BLUEPRINTER!
 
-Installation Guide / / / /
+## Installation
 
-You will need to install Bepinex into nuclear option first. Bepinex is a modloader. https://docs.google.com/document/d/16aRWcrkt89YEn9_THwe9Fxo7AYPLE9SYSab_Y929dvE
-
-Install Nikkorap's Blueprinter mod, which allows loading of arbitrary nuclear option assetbundles. https://github.com/nikkorap/NOBlueprinter-Releases/releases/latest
-
-Download the .nobp file from this repository's Releases and place it into Nuclear Option/Bepinex/Plugins.
+1. Install BepInEx and Blueprinter.
+2. Download the latest KR-35 Aggressor ZIP from Releases.
+3. Extract the archive into your Nuclear Option installation directory.
+4. Merge the BepInEx folder when prompted.
+5. Launch Nuclear Option and enjoy!
 
 
 ## Credits & Acknowledgements
@@ -26,7 +26,8 @@ Download the .nobp file from this repository's Releases and place it into Nuclea
 - **BepInEx** — BepInEx development team.
 - **Nuclear Option** — Shockfront Studios.
 - **Mikoyan Gurevich Design Bureau** — real life designer of MIG35.
-
+- 
+The original model creator remains unidentified. If you are the original creator, please contact us so that appropriate attribution or permissions can be addressed.
 The original donor model has been extensively modified using power of autism, insomnia, OCD and AI including
 airframe geometry, cockpit, textures, structural reinforcement,
 damage modelling and flight integration.
