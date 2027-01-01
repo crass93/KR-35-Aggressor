@@ -1,0 +1,24 @@
+Optional source build for the R34.11 display add-on
+
+A precompiled DLL is in the KR35DisplayArt folder. The source project
+can be built separately using a .NET SDK with netstandard2.1 support
+and your installed Unity game assemblies. Use the actual game folder
+on your machine. From the extracted Source folder, run this command.
+
+dotnet build KR35Displays.csproj -c Release -p:GameDir="C:\Program Files (x86)\Steam\steamapps\common\Nuclear Option"
+
+If necessary, set the Managed path in the project to the game's
+*_Data\Managed folder. The only build output that belongs under
+BepInEx\plugins\KR35DisplayArt is KR35Displays.dll.
+
+The supplied binary was compiled using Roslyn and compile-time API
+signatures because the game assemblies were not available in the
+build environment. The optional project above uses your own DLLs.
+It has not been built against your Windows installation here.
+
+KR35.frames embeds the original KR-35 front artwork and a projection
+of the flight mesh. The file contains six little-endian 32-bit header
+values, the bottom-up 1024 x 256 RGBA profile, a 256-entry RGB palette,
+151 frame offsets and 150 bottom-up frames. Each scan line stores
+two unsigned 16-bit pixel bounds followed by palette indices for
+that interval. The playback code unpacks only the current frame.
