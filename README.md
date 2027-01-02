@@ -1,4 +1,6 @@
 # KR-35-Aggressor
+![Aggressor](promo4.PNG)
+
 Rank 3 Air to Air focused Multirole jet for Nuclear option.
 
 The KR-35 "Aggressor" is PALA's mainstay twin-engine air superiority fighter. PALA redesigned and modernized a proven but obsolete airframe to reduce R&D and production costs. While the Aggressor lacks the stealth and maneuverability of its rivals, it combines modern avionics, powerful engines and a large weapons payload while remaining economical to produce at scale.
